@@ -1,0 +1,46 @@
+{
+    "geode": "5.11.2",
+    "gd": {
+        "android": "2.2081",
+        "win": "2.2081"
+    },
+    "id": "yourname.run-log",
+    "name": "Run Log",
+    "version": "v1.0.0",
+    "developer": "yourname",
+    "description": "Shows your best runs from each start position while you play.",
+    "tags": ["gameplay", "utility", "offline"],
+    "settings": {
+        "runs-to-show": {
+            "type": "int", "name": "Runs to show",
+            "default": 3, "min": 1, "max": 10
+        },
+        "whole-level": {
+            "type": "bool", "name": "Whole-level runs",
+            "description": "Rank runs from every start position by length, instead of only the current one.",
+            "default": false
+        },
+        "text-color": {
+            "type": "rgba", "name": "Text color",
+            "default": { "r": 255, "g": 255, "b": 255, "a": 200 }
+        },
+        "pos-x": {
+            "type": "float", "name": "X position %",
+            "default": 2.0, "min": 0, "max": 100
+        },
+        "pos-y": {
+            "type": "float", "name": "Y position %",
+            "default": 4.0, "min": 0, "max": 100
+        },
+        "gold-on-best": {
+            "type": "bool", "name": "Gold on new best",
+            "description": "Turns the percentage gold while you are beating your best run.",
+            "default": true
+        },
+        "reset-mode": {
+            "type": "string", "name": "Clear runs",
+            "default": "Game Restart",
+            "one-of": ["Game Restart", "Leaving Level", "Never"]
+        }
+    }
+}
